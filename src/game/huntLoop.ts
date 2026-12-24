@@ -1,5 +1,5 @@
 import type { MonsterSpec } from "./monsters";
-import { Rathalos3DRenderer } from "./RathalosV1.html";
+import { Rathalos3DRenderer } from "./Rathalos V1.html";
 
 export interface HuntLoopOptions {
   boss: MonsterSpec;
