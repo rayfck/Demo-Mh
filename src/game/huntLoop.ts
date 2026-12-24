@@ -1,4 +1,4 @@
-<pre>import type { MonsterSpec } from "./monsters";
+import type { MonsterSpec } from "./monsters";
 import { Rathalos3DRenderer } from "./rathalos3d";
 export interface HuntLoopOptions {
 boss: MonsterSpec;
@@ -154,4 +154,4 @@ const ctx = this.ctx;
 ctx.clearRect(0, 0, this.width, this.height);
 }
 }
-</pre>
+
