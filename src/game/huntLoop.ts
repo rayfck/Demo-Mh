@@ -5,8 +5,8 @@ export interface HuntLoopOptions {
   boss: MonsterSpec;
   roster: MonsterSpec[];
   audioEnabled: boolean;
-  onScoreSubmit?: (score: number) =&gt; void;
-  onSaveBestScore?: (bestScore: number) =&gt; void;
+  onScoreSubmit?: (score: number) =>; void;
+  onSaveBestScore?: (bestScore: number) =>; void;
 }
 
 interface DamageNumber {
